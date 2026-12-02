@@ -1,6 +1,6 @@
-# 醫智匯 plugin 2026.12.2 安全掃描報告
+# 醫智匯 plugin 2026.12.4 安全掃描報告
 
-產生時間：2026-12-01 15:48 UTC　結果：**通過**
+產生時間：2026-12-02 14:39 UTC　結果：**通過**
 
 這份報告由發佈流程自動產生：每一次發佈或改版，plugin 裡的每一份 skill 都用兩個第三方開源掃描工具檢查過，
 工具只在離線模式執行（不連網、不送 AI 分析）。**通過代表「下面列的自動檢查沒有發現擋下的問題」，不代表保證安全。**
@@ -17,7 +17,7 @@
 |---|---|---|---|---|
 | wanfangai-anatomy-3d | 32 | 3 | 3 | 通過 |
 | wanfangai-app-metrics | 32 | 3 | 3 | 通過 |
-| wanfangai-backend-rewrite | 41 | 5 | 3 | 通過 |
+| wanfangai-backend-rewrite | 41 | 5 | 2 | 通過 |
 | wanfangai-browser-features | 32 | 3 | 3 | 通過 |
 | wanfangai-chart-dashboard | 32 | 3 | 3 | 通過 |
 | wanfangai-classify | 50 | 7 | 2 | 通過 |

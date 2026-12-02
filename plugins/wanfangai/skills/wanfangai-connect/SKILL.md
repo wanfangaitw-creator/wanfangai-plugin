@@ -122,7 +122,7 @@ Codex 的沙箱預設不能上網，會回 DNS、ENOTFOUND 這類錯誤——那
 ## 接下來
 
 - **使用者問「現在打得開嗎」「在哪裡看」「手機能看嗎」**：先用 `GET /apps/{slug}` 查，不要只看本機——
-  試用版網址在 `playground.url`（上次發佈的那一版；本機剛改的要重新發佈才看得到），正式區在 `url`（2026-10-01 第 174 項）
+  測試版網址在 `playground.url`（上次發佈的那一版；本機剛改的要重新發佈才看得到），正式區在 `url`（2026-10-01 第 174 項）
 - 要做新工具 → `wanfangai-new-app`
 - 寫或改 `app-manifest.yml`、談到資料或等級 → `wanfangai-classify`
 - 使用者說「發佈」「放上去」→ `wanfangai-publish`
